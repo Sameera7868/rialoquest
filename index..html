@@ -1,0 +1,46 @@
+import discord
+from discord.ext import commands
+
+intents = discord.Intents.default()
+intents.messages = True
+bot = commands.Bot(command_prefix='!', intents=intents)
+
+quiz = [
+    {
+        "question": "What is the primary goal of Rialo?",
+        "options": ["A) To create a centralized AI platform",
+                    "B) To build a blockchain for the real world",
+                    "C) To develop a social media application",
+                    "D) To launch a new cryptocurrency"],
+        "answer": "B",
+        "answer_text": {
+            "English": "To build a blockchain for the real world",
+            "Roman": "Real world ke liye blockchain banane ka goal"
+        }
+    },
+    {
+        "question": "Which feature does Rialo offer to enhance agent interactions?",
+        "options": ["A) Native webcalls for AI agents",
+                    "B) Centralized data storage",
+                    "C) Manual task assignments",
+                    "D) Limited API integrations"],
+        "answer": "A",
+        "answer_text": {
+            "English": "Native webcalls for AI agents",
+            "Roman": "AI agents ke liye native webcalls"
+        }
+    },
+    {
+        "question": "What is the purpose of SCALE in Rialo?",
+        "options": ["A) To provide a platform for social networking",
+                    "B) To facilitate simple contracts for agent labor execution",
+                    "C) To create a new cryptocurrency",
+                    "D) To develop a gaming platform"],
+        "answer": "B",
+        "answer_text": {
+            "English": "To facilitate simple contracts for agent labor execution",
+            "Roman": "Agent labor execute karne ke liye simple contracts facilitate karna"
+        }
+    },
+    {
+        "question": "
